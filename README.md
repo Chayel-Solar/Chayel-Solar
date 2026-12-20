@@ -26,8 +26,22 @@ Hi, I am Chayel 🌸 I study Data Science at the University of Florida and explo
 | --- | --- | --- |
 | 🌿 [Biodiversity Bias Study](https://github.com/Chayel-Solar/study-on-biodiversity-bias) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/study-on-biodiversity-bias?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Research](https://img.shields.io/badge/Research-FFB6C1?style=flat-square) |
 | 🔭 [Nature Field Observations](https://github.com/Chayel-Solar/nature-field-observations) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/nature-field-observations?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![iNaturalist](https://img.shields.io/badge/iNaturalist-FFB6C1?style=flat-square) |
+| 🎗️ Breast Cancer Survival Prediction | Ongoing | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Lifelines](https://img.shields.io/badge/Lifelines-FFB6C1?style=flat-square) ![METABRIC](https://img.shields.io/badge/METABRIC-FF8FB1?style=flat-square) ![Cox Model](https://img.shields.io/badge/Cox%20Proportional%20Hazards-FFB6C1?style=flat-square) |
 | 😊 [Expression Recognition](https://github.com/Chayel-Solar/expression-recognition) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/expression-recognition?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FFB6C1?style=flat-square) |
 | 🧪 [Lab 11 Coursework](https://github.com/Chayel-Solar/lab11-CS-GH) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/lab11-CS-GH?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) |
+
+### Skills
+
+![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-FF69B4?style=flat-square&logo=r&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-FFB6C1?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-FFB6C1?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-FFB6C1?style=flat-square)
+![Lifelines](https://img.shields.io/badge/Lifelines-FFB6C1?style=flat-square)
+![tidyverse](https://img.shields.io/badge/tidyverse-FF8FB1?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-FF8FB1?style=flat-square&logo=jupyter&logoColor=white)
+![RStudio](https://img.shields.io/badge/RStudio-FF8FB1?style=flat-square&logo=rstudio&logoColor=white)
+![Survival Analysis](https://img.shields.io/badge/Survival%20Analysis-FF69B4?style=flat-square)
 
 ### Interests
 
