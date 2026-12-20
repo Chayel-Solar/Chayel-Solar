@@ -1,47 +1,51 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=1000&multiline=true&width=560&height=80&lines=Chayel+Solar;Data+Science+Student+at+UF;Future+Statistician+and+Science+Communicator)](https://github.com/Chayel-Solar)
+![Header](https://capsule-render.vercel.app/api?type=soft&color=FFB6C1&height=120&section=header&text=Chayel%20Solar&fontColor=ffffff&fontSize=44)
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/chayelrssolar)
-[![Repositories](https://img.shields.io/badge/Repositories-Chayel--Solar-black?style=flat-square&logo=github)](https://github.com/Chayel-Solar?tab=repositories)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=18&color=FF69B4&duration=2000&pause=1000&multiline=true&width=560&height=80&lines=Data+Science+Student+at+UF;Future+Statistician+and+Science+Communicator;Biodiversity+%7C+Machine+Learning+%7C+Storytelling)](https://github.com/Chayel-Solar)
 
-![GitHub Stats](https://github-readme-stats-alpha.vercel.app/api?username=Chayel-Solar&cc=22272e&tc=37BCF6&ic=fff&bc=0000)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-FF69B4?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chayelrssolar)
+[![Repositories](https://img.shields.io/badge/Repositories-Chayel--Solar-FFB6C1?style=flat-square&logo=github&logoColor=white)](https://github.com/Chayel-Solar?tab=repositories)
+[![UF](https://img.shields.io/badge/University%20of%20Florida-Honors-FF8FB1?style=flat-square)](https://www.ufl.edu)
+
+![GitHub Stats](https://github-readme-stats-alpha.vercel.app/api?username=Chayel-Solar&title_color=FF69B4&icon_color=FF8FB1&text_color=FFFFFF&bg_color=0000&hide_border=true)
 
 </div>
 
-Hi, I am Chayel. I study Data Science at the University of Florida and explore biodiversity, machine learning, and the ways people interact with the natural world.
+Hi, I am Chayel 🌸 I study Data Science at the University of Florida and explore biodiversity, machine learning, and the ways people interact with the natural world.
 
-- Honors Program student working toward a B.S. in Data Science with a Bioinformatics minor
-- Teaching assistant for Introductory Statistics
-- Staff writer for PRISM Honors literary magazine
-- AWM member and peer mentor
-- Aiming to become a statistician and scientific communicator
+- 🎓 Honors Program student working toward a B.S. in Data Science with a Bioinformatics minor
+- 📊 Teaching assistant for Introductory Statistics
+- ✍️ Staff writer for PRISM Honors literary magazine
+- 🤝 AWM member and peer mentor
+- 🌷 Aiming to become a statistician and scientific communicator
 
 ### Projects
 
-| Biodiversity and Nature | | |
-| --- | --- | --- |
 | Title | Stars | Technologies |
-| [Biodiversity Bias Study](https://github.com/Chayel-Solar/study-on-biodiversity-bias) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/study-on-biodiversity-bias?style=flat-square&labelColor=black) | ![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python) ![Research](https://img.shields.io/badge/Research-black?style=flat-square) |
-| [Nature Field Observations](https://github.com/Chayel-Solar/nature-field-observations) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/nature-field-observations?style=flat-square&labelColor=black) | ![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python) ![iNaturalist](https://img.shields.io/badge/iNaturalist-black?style=flat-square) |
-
-| Machine Learning and Coursework | | |
 | --- | --- | --- |
-| Title | Stars | Technologies |
-| [Expression Recognition](https://github.com/Chayel-Solar/expression-recognition) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/expression-recognition?style=flat-square&labelColor=black) | ![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-black?style=flat-square) |
-| [Lab 11 Coursework](https://github.com/Chayel-Solar/lab11-CS-GH) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/lab11-CS-GH?style=flat-square&labelColor=black) | ![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python) |
+| 🌿 [Biodiversity Bias Study](https://github.com/Chayel-Solar/study-on-biodiversity-bias) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/study-on-biodiversity-bias?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Research](https://img.shields.io/badge/Research-FFB6C1?style=flat-square) |
+| 🔭 [Nature Field Observations](https://github.com/Chayel-Solar/nature-field-observations) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/nature-field-observations?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![iNaturalist](https://img.shields.io/badge/iNaturalist-FFB6C1?style=flat-square) |
+| 😊 [Expression Recognition](https://github.com/Chayel-Solar/expression-recognition) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/expression-recognition?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FFB6C1?style=flat-square) |
+| 🧪 [Lab 11 Coursework](https://github.com/Chayel-Solar/lab11-CS-GH) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/lab11-CS-GH?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) |
 
 ### Interests
 
-- Biodiversity and conservation
-- GIS and geospatial analysis
-- Machine learning
-- Data analysis and visualization
-- Human and environment interaction
+- 🦋 Biodiversity and conservation
+- 🗺️ GIS and geospatial analysis
+- 🤖 Machine learning
+- 📈 Data analysis and visualization
+- 🌎 Human and environment interaction
 
 ### Stats
 
-[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chayel-Solar&theme=dracula)](https://github.com/Chayel-Solar)
-[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Chayel-Solar&theme=dracula)](https://github.com/Chayel-Solar)
+[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chayel-Solar&theme=radical)](https://github.com/Chayel-Solar)
+[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Chayel-Solar&theme=radical)](https://github.com/Chayel-Solar)
 
-[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chayel-Solar&theme=dracula)](https://github.com/Chayel-Solar)
+[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chayel-Solar&theme=radical)](https://github.com/Chayel-Solar)
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=soft&color=FFB6C1&height=80&section=footer)
+
+</div>
