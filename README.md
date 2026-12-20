@@ -21,12 +21,12 @@ Hi, I am Chayel. I study Data Science at the University of Florida and explore b
 
 ### Projects
 
-| Title | ML Model | Stars | Technologies |
-| --- | --- | --- | --- |
-| [Biodiversity Bias Study](https://github.com/Chayel-Solar/study-on-biodiversity-bias) | None | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/study-on-biodiversity-bias?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Research](https://img.shields.io/badge/Research-FFB6C1?style=flat-square) |
-| [Nature Field Observations](https://github.com/Chayel-Solar/nature-field-observations) | None | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/nature-field-observations?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![iNaturalist](https://img.shields.io/badge/iNaturalist-FFB6C1?style=flat-square) |
-| [Breast Cancer Survival Prediction](https://github.com/abdulksidani-png/breast-cancer-overall-survival-cox) | Cox proportional hazards model | ![Stars](https://img.shields.io/github/stars/abdulksidani-png/breast-cancer-overall-survival-cox?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Lifelines](https://img.shields.io/badge/Lifelines-FFB6C1?style=flat-square) ![METABRIC](https://img.shields.io/badge/METABRIC-FF8FB1?style=flat-square) |
-| [Expression Recognition](https://github.com/Chayel-Solar/expression-recognition) | Facial expression classifier | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/expression-recognition?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FFB6C1?style=flat-square) |
+| Title | Stars | Technologies |
+| --- | --- | --- |
+| [Biodiversity Bias Study](https://github.com/Chayel-Solar/study-on-biodiversity-bias) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/study-on-biodiversity-bias?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Random Forest](https://img.shields.io/badge/Random%20Forest-FF8FB1?style=flat-square) ![Research](https://img.shields.io/badge/Research-FFB6C1?style=flat-square) |
+| [Nature Field Observations](https://github.com/Chayel-Solar/nature-field-observations) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/nature-field-observations?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![iNaturalist](https://img.shields.io/badge/iNaturalist-FFB6C1?style=flat-square) |
+| [Breast Cancer Survival Prediction](https://github.com/abdulksidani-png/breast-cancer-overall-survival-cox) | ![Stars](https://img.shields.io/github/stars/abdulksidani-png/breast-cancer-overall-survival-cox?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Lifelines](https://img.shields.io/badge/Lifelines-FFB6C1?style=flat-square) ![METABRIC](https://img.shields.io/badge/METABRIC-FF8FB1?style=flat-square) ![Cox Model](https://img.shields.io/badge/Cox%20Proportional%20Hazards-FF69B4?style=flat-square) |
+| [Expression Recognition](https://github.com/Chayel-Solar/expression-recognition) | ![Stars](https://img.shields.io/github/stars/Chayel-Solar/expression-recognition?style=flat-square&labelColor=black&color=FF69B4) | ![Python](https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FFB6C1?style=flat-square) |
 
 ### Skills
 
@@ -43,11 +43,12 @@ Hi, I am Chayel. I study Data Science at the University of Florida and explore b
 
 ### Interests
 
-- Biodiversity and conservation
-- GIS and geospatial analysis
-- Machine learning
-- Data analysis and visualization
-- Human and environment interaction
+- Survival analysis and biomedical modeling
+- Bioinformatics and computational biology
+- Environmental data analysis
+- Data visualization and scientific writing
+- Statistics education and peer mentoring
+- The ethics and future of AI research
 
 ### Stats
 
