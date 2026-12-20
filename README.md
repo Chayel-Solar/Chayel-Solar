@@ -11,7 +11,7 @@
 
 </div>
 
-Hi, I am Chayel. I study Data Science at the University of Florida and explore biodiversity, machine learning, and the ways people interact with the natural world.
+Hi, I am Chayel. I study Data Science at the University of Florida and explore bioinformatics, machine learning, and problem solving.
 
 - Honors Program student working toward a B.S. in Data Science with a Bioinformatics minor
 - Teaching assistant for Introductory Statistics
